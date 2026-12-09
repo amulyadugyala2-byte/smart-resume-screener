@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project-specific exclusions
+
+# Resume files - never upload candidate information
+data/resumes/*
+!data/resumes/.gitkeep
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# IDE settings
+.vscode/
+
+# Database files
+*.db
+*.sqlite3
+
+# Credentials
+*.key

@@ -1,0 +1,10 @@
+gradio
+numpy
+pandas
+scipy
+scikit-learn
+nltk
+pymupdf
+python-docx
+matplotlib
+plotly
